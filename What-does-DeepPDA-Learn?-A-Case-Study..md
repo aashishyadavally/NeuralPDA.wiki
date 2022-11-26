@@ -1,4 +1,3 @@
-### What does DeepPDA learn? A Case Study.
 In the following figure, CFG/PDG predictions for the attached Java program are illustrated for three variants of our model: (a) DeepPDA, (b) DeepPDA w/o Intra-Statement Context Learning, (c) DeepPDA w/o Inter-Statement Context Learning.
 
 <p align="center">
