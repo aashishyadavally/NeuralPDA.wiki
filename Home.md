@@ -1,1 +1,1 @@
-Welcome to the DeepPDA wiki!
+Welcome to the NeuralPDA wiki!
